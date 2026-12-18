@@ -1,0 +1,50 @@
+* { box-sizing:border-box }
+:root { --blue:#073ef4; --ink:#060e2b; --muted:#465b80; font:16px -apple-system,BlinkMacSystemFont,system-ui,sans-serif; color:var(--ink) }
+body { margin:auto; width:min(90%,1320px); min-height:100vh; min-height:100svh; display:flex; flex-direction:column; background:radial-gradient(ellipse at 73% 48%,#cae6ff,transparent 46%),#edf5ff }
+header,footer,nav,.brand,footer span,a,#demo { display:flex; align-items:center }
+header,footer,#demo { justify-content:space-between }
+header { padding:26px 0 }
+.brand { font-size:clamp(22px,2.3vw,34px); font-weight:850; letter-spacing:-.045em; gap:.42em }
+.brand img { width:1.85em }
+nav { gap:3.4vw; font-size:clamp(16px,1.45vw,21px) }
+button { padding:0; color:inherit; font:inherit; background:none; border:0; cursor:pointer; min-height:44px }
+button:hover,h1 span,#demo svg { color:var(--blue) }
+main { flex:1; display:grid; grid-template-columns:51% 49%; align-items:center; padding:4vh 0 }
+h1 { margin:0; letter-spacing:-.045em; font-size:min(5.22vw,76px); line-height:1.05; font-weight:830 }
+h1 span { display:block }
+section p { text-wrap:balance; margin:1.2em 0 1.65em; max-width:21em; font-size:clamp(18px,2vw,29px); line-height:1.32; color:var(--muted); letter-spacing:-.025em }
+a { background:var(--blue); color:white; width:fit-content; text-decoration:none; font-size:clamp(19px,2vw,29px); letter-spacing:-.02em; font-weight:650; border-radius:.67em; padding:.68em 1.48em; gap:.42em }
+a:hover { background:#002fc7 }
+svg { width:1.25em; height:1.25em }
+small,footer { font-size:clamp(14px,1.32vw,19px); color:var(--muted) }
+small { display:block; margin-top:.95em }
+.preview { width:94%; margin:-6% auto 0; position:relative }
+.preview img { width:120%; height:auto; margin:-7% -10% -5%; display:block; mask-image:radial-gradient(ellipse closest-side,#000 83%,transparent 130%) }
+#demo { position:relative; width:100%; padding:.5em .8em; font-size:min(2.92vw,43px); border:2px solid white; background:#ffffffa1; border-radius:.6em; box-shadow:0 20px 40px #287df33b; color:#515f78; letter-spacing:-.025em }
+#demo:hover { background:#ffffffd6 }
+#demo i { font-style:normal; margin:0 .22em }
+#demo b { color:var(--ink); border-right:.08em solid var(--blue); padding-right:.18em; font-weight:600 }
+button svg,footer svg { stroke:currentColor; fill:none; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; width:1em; height:1em }
+footer { padding:24px 0 32px; border-top:1px solid #c3d6ec }
+footer span { gap:.6em }
+footer svg { width:1.4em; height:1.4em }
+dialog { width:min(92%,540px); border:none; border-radius:24px; color:inherit; padding:30px; line-height:1.55 }
+dialog::backdrop { background:#06163966 }
+dialog button { float:right; width:44px; font-size:28px; margin:-6px -10px 0 0 }
+h2 { margin:0; line-height:1.25 }
+ol { padding-left:1.3em }
+li { margin-top:1em }
+@media(max-width:760px) {
+  body { width:91%; background:radial-gradient(ellipse at 50% 73%,#cde6ff,transparent 44%),#edf5ff }
+  header { padding:12px 0 }
+  .brand { font-size:clamp(15px,4.6vw,23px); gap:.28em }
+  nav { font-size:clamp(12px,3.4vw,16px); gap:3vw }
+  main { display:flex; flex-direction:column; justify-content:center; text-align:center; padding:36px 0 }
+  h1 { font-size:min(9.7vw,61px) }
+  section p { margin:1.15em auto 1.5em; font-size:clamp(17px,4.6vw,22px) }
+  a { margin:auto }
+  small { font-size:clamp(12px,3.5vw,16px) }
+  .preview { margin:34px auto 0; width:min(90%,420px) }
+  #demo { font-size:min(5.85vw,31px) }
+  footer { font-size:clamp(11px,3.1vw,15px); padding:18px 0 }
+}
